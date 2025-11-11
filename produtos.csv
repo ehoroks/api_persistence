@@ -1,0 +1,16 @@
+id,nome,categoria,preco
+2,Feijão Carioca,Alimentos,7.2
+3,Açúcar Refinado,Alimentos,4.8
+4,Sal Refinado,Alimentos,2.0
+5,Óleo de Soja,Alimentos,6.9
+6,Macarrão Espaguete,Massas,5.3
+7,Farinha de Trigo,Alimentos,4.1
+8,Café Torrado e Moído,Bebidas,14.5
+9,Leite Integral,Bebidas,5.8
+10,Achocolatado em Pó,Bebidas,9.6
+11,Refrigerante Cola,Bebidas,7.5
+12,Suco de Laranja,Bebidas,6.7
+13,Detergente Neutro,Limpeza,2.3
+14,Desinfetante Floral,Limpeza,5.1
+16,note,eletronicos,2000.0
+17,Monitor Gamer,Eletrônicos,1599.9
